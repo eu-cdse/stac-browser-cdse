@@ -352,8 +352,8 @@ export default {
           {
             "type": "Collection",
             "stac_version": "1.1.0",
-            "id": "sentinel-5p-l2-so2-offl",
-            "title": "Sentinel-5P Level 2 Sulphur Dioxide (OFFL)",
+            "id": "sentinel-5p-l2-so2",
+            "title": "Sentinel-5P Level 2 Sulphur Dioxide",
             "description": "This Collection provides Sentinel-5P Level-2 SO2 products, which contains high-resolution imagery of atmospheric sulfur dioxide concentrations.",
             "license": "other",
             "extent": {
@@ -394,7 +394,7 @@ export default {
               {
                 "rel": "self",
                 "type": "application/json",
-                "href": "https://stac.opensearch.dataspace.copernicus.eu/v1/collections/sentinel-5p-l2-so2-offl"
+                "href": "https://stac.opensearch.dataspace.copernicus.eu/v1/collections/sentinel-5p-l2-so2"
               }
             ]
           },
@@ -492,7 +492,7 @@ export default {
               {
                 "rel": "self",
                 "type": "application/json",
-                "href": "https://stac.dataspace.copernicus.eu/v1/collections/clms_ndvi_global_300m_10daily_v3_cog"
+                "href": "https://stac.opensearch.dataspace.copernicus.eu/v1/collections/clms_ndvi_global_300m_10daily_v3_cog"
               }
             ]
           }
